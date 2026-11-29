@@ -11,13 +11,35 @@
                 @for (variant of product.variants; track variant.name; let i = $index){
                     <button
                         [class.active]="$index === selectedVariant"
+                        [attr.aria-label]="'Seleccionar ' + variant.name"
+                        [attr.aria-pressed]="$index === selectedVariant"
                         (click)="selectedVariant = $index">
                         <img [src]="variant.imageUrl" [alt]="variant.name" />
                     </button>
                 }
             </div>
         }
-    <button class="buy-btn">Ver detalle</button>
+        @if (product.sizes?.length) {
+            <div class="size-selector" role="group" aria-label="Seleccionar tamaño">
+                Tamaño
+                <div class="size-options">
+                    @for (size of product.sizes; track size) {
+                        <button
+                            class="size-option"
+                            type="button"
+                            [class.selected]="size === selectedSize"
+                            [attr.aria-pressed]="size === selectedSize"
+                            (click)="selectedSize = size">
+                            {{ size }}
+                        </button>
+                    }
+                </div>
+            </div>
+        }
+    <button class="buy-btn" type="button" [class.added]="addedToCart()" [disabled]="addedToCart()" (click)="addToCart()">
+        {{ addedToCart() ? '¡Agregado! ✓' : 'Agregar al carrito' }}
+    </button>
+    <span class="cart-status" role="status" aria-live="polite">{{ addedToCart() ? 'Producto agregado al carrito' : '' }}</span>
     <app-wsp-button
         [product]="product"
         [selectedVariant]="product.variants.length ? product.variants[selectedVariant] : undefined">

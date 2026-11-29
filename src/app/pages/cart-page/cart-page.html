@@ -1,0 +1,48 @@
+<main class="cart-page">
+  <div class="cart-heading">
+    <div><p class="eyebrow">Tu selección</p><h2>Carrito</h2></div>
+    @if (cart.lines().length) {
+      <button class="text-button" type="button" (click)="cart.clear()">Vaciar carrito</button>
+    }
+  </div>
+
+  @if (cart.lines().length) {
+    <div class="cart-layout">
+      <ul class="cart-lines" aria-label="Productos en el carrito">
+        @for (line of cart.lines(); track line.productId + ':' + (line.variantName ?? '') + ':' + (line.size ?? '')) {
+          <li class="cart-line">
+            <img class="line-image" [src]="line.imageUrl" [alt]="line.product.name + (line.variant ? ', ' + line.variant.name : '')">
+            <div class="line-details">
+              <h3>{{ line.product.name }}</h3>
+              @if (line.variant) { <p>{{ line.variant.name }}</p> }
+              @if (line.size) { <p>Tamaño: {{ line.size }}</p> }
+              <p class="unit-price">{{ money(line.unitPrice) }} c/u</p>
+            </div>
+            <div class="quantity-control" [attr.aria-label]="'Cantidad de ' + line.product.name">
+              <button type="button" [attr.aria-label]="'Disminuir cantidad de ' + line.product.name" (click)="cart.decrease(line.productId, line.variantName, line.size)">−</button>
+              <span aria-live="polite">{{ line.quantity }}</span>
+              <button type="button" [attr.aria-label]="'Aumentar cantidad de ' + line.product.name" (click)="cart.increase(line.productId, line.variantName, line.size)">+</button>
+            </div>
+            <strong class="line-total">{{ money(line.lineTotal) }}</strong>
+            <button class="remove-button" type="button" [attr.aria-label]="'Quitar ' + line.product.name + ' del carrito'" (click)="cart.remove(line.productId, line.variantName, line.size)">Quitar</button>
+          </li>
+        }
+      </ul>
+
+      <aside class="summary" aria-label="Resumen del pedido">
+        <h3>Resumen</h3>
+        <p><span>Subtotal</span><strong>{{ money(cart.subtotal()) }}</strong></p>
+        <small>El envío y la disponibilidad se coordinan por WhatsApp.</small>
+        <app-wsp-button [message]="orderMessage()"></app-wsp-button>
+        <a class="continue-link" routerLink="/">Seguir comprando</a>
+      </aside>
+    </div>
+  } @else {
+    <section class="empty-cart">
+      <div class="empty-icon" aria-hidden="true">♡</div>
+      <h3>Tu carrito está vacío</h3>
+      <p>Explorá el catálogo y agregá tus piezas favoritas.</p>
+      <a class="continue-link" routerLink="/">Ver productos</a>
+    </section>
+  }
+</main>

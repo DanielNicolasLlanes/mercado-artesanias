@@ -6,4 +6,5 @@ interface Product {
     category: string;
     imageUrl: string;
     variants: ProductVariant[];
+    sizes?: string[];
 }

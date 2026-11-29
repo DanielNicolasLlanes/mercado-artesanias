@@ -1,7 +1,8 @@
 <nav class="nav plus-jakarta-sans">
     <ul>
-        <li><a href="">Inicio</a></li>
-        <li><a href="">Catalogo</a></li>
+        <li><a routerLink="/">Inicio</a></li>
+        <li><a routerLink="/" fragment="catalogo">Catálogo</a></li>
         <li><a href="">Sobre nosotros</a></li>
+        <li><a class="cart-link" routerLink="/carrito" aria-label="Ir al carrito">Carrito <span class="cart-count" [attr.aria-label]="cart.itemCount() + ' productos'">{{ cart.itemCount() }}</span></a></li>
     </ul>
 </nav>

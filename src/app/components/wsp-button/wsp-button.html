@@ -2,6 +2,6 @@
    [href]="whatsappUrl"
    target="_blank"
    rel="noopener noreferrer"
-   [attr.aria-label]="'Consultar por WhatsApp sobre ' + product.name">
-  Consultar por WhatsApp
+   [attr.aria-label]="message ? 'Enviar pedido por WhatsApp' : 'Consultar por WhatsApp sobre ' + (product?.name ?? 'este producto')">
+  {{ message ? 'Enviar pedido por WhatsApp' : 'Consultar por WhatsApp' }}
 </a>
