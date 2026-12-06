@@ -16,7 +16,7 @@ export interface CartLine extends StoredCartLine {
   imageUrl: string;
 }
 
-const STORAGE_KEY = 'mercado-artesanias:cart:v1';
+const STORAGE_KEY = 'mercado-artesanias:cart:v2';
 
 @Injectable({ providedIn: 'root' })
 export class CartService {
