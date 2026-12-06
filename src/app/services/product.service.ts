@@ -29,9 +29,74 @@ export class ProductService {
       { id: 2, name: 'Beagle', description: 'Figura decorativa de animal', price: 15.99,
         category: 'animales', imageUrl: '/catalog/animales/animales, beagle - dorado.webp', variants: [
           { name: 'Dorado', imageUrl: '/catalog/animales/animales, beagle - dorado.webp' },
-          { name: 'Gris', imageUrl: '/catalog/animales/animales, beagle - gris.png' },
-          { name: 'Chocolate', imageUrl: '/catalog/animales/animales, beagle - chocolate.png' },
+          { name: 'Gris', imageUrl: '/catalog/animales/animales, beagle - gris.webp' },
+          { name: 'Chocolate', imageUrl: '/catalog/animales/animales, beagle - chocolate.webp' },
         ] },
+
+      { id: 2, name: 'Aguila Calva', description: 'Figura decorativa de animal', price: 20.99,
+        category: 'animales', imageUrl: '/catalog/animales/animales, águila calva sobre roca.webp', variants: [] },
+
+      { id: 2, name: 'Cerdito Feliz', description: 'Figura decorativa de animal', price: 20.99,
+        category: 'animales', imageUrl: '/catalog/animales/animales, Cerdito rosado de cerámica feliz.webp', variants: [
+          { name: 'Rosado', imageUrl: '/catalog/animales/animales, Cerdito rosado de cerámica feliz.webp' },
+          { name: 'Beige', imageUrl: '/catalog/animales/animales, Cerdito beige de cerámica feliz.webp' },
+        ] },
+
+      { id: 2, name: 'Cerdito de la suerte ornamental', description: 'Figura decorativa de animal', price: 20.99,
+        category: 'animales', imageUrl: '/catalog/animales/animales, Cerdito de la suerte blanco ornamental.webp', variants: [
+          { name: 'Blanco', imageUrl: '/catalog/animales/animales, Cerdito de la suerte blanco ornamental.webp' },
+          { name: 'Dorado', imageUrl: '/catalog/animales/animales, Cerdito de la suerte dorado ornamental.webp' },
+        ] },
+
+       { id: 2, name: 'Cerdito con monedas y tesoro', description: 'Figura decorativa de animal', price: 20.99,
+        category: 'animales', imageUrl: '/catalog/animales/animales, Cerdito dorado con monedas y tesoro.webp', variants: [] },
+      
+      { id: 2, name: 'Gallo sobre calabaza', description: 'Figura decorativa de animal', price: 20.99,
+      category: 'animales', imageUrl: '/catalog/animales/animales, gallo sobre calabaza y musgo.webp', variants: [
+        { name: 'Marrón', imageUrl: '/catalog/animales/animales, Gallo sobre Calabazas marrón.webp' },
+        { name: 'Gris', imageUrl: '/catalog/animales/animales, gallo sobre calabaza y musgo.webp' },
+      ] },
+
+      { id: 2, name: 'Loro', description: 'Figura decorativa de animal', price: 20.99,
+      category: 'animales', imageUrl: '/catalog/animales/animales, loro azul.webp', variants: [
+        { name: 'Azúl', imageUrl: '/catalog/animales/animales, loro azul.webp' },
+        { name: 'Verde', imageUrl: '/catalog/animales/animales, loro verde.webp' },
+      ] },
+
+      { id: 2, name: 'Mono de la fortuna', description: 'Figura decorativa de animal', price: 20.99,
+        category: 'animales', imageUrl: '/catalog/animales/animales, Mono de la Fortuna con Monedas.webp', variants: [] },
+
+      { id: 3, name: 'Perro salchicia', description: 'Figura decorativa de animal', price: 20.99,
+      category: 'animales', imageUrl: '/catalog/animales/animales, perro salchicha Marrón y Dorado Glossy.png.webp', variants: [
+        {name: 'Marrón y dorado glossy', imageUrl: '/catalog/animales/animales, perro salchicha Marrón y Dorado Glossy.webp'},
+        {name: 'Negro y dorado glossy', imageUrl: '/catalog/animales/animales, perro salchicha Negro y Dorado Glossy.webp'},
+      ] },
+
+      { id: 3, name: 'Perro Shar Pei', description: 'Figura decorativa de animal', price: 20.99,
+        category: 'animales', imageUrl: '/catalog/animales/animales, Shar Pei dorado sentado.webp', variants: [
+          {name: 'Dorado', imageUrl: '/catalog/animales/animales, Shar Pei dorado sentado.webp'},
+          {name: 'Gris', imageUrl: '/catalog/animales/animales, Shar Pei gris sentado.webp'},
+        ] },
+      
+      { id: 3, name: 'Búho majestuoso', description: 'Figura decorativa de animal', price: 20.99,
+        category: 'animales', imageUrl: '/catalog/animales/Búho majestuoso blanco perla.webp', variants: [
+          {name: 'Blanco perla', imageUrl: '/catalog/animales/Búho majestuoso blanco perla.webp'},
+          {name: 'Gris', imageUrl: '/catalog/animales/Búho majestuoso gris.webp'},
+        ] },
+
+      { id: 2, name: 'Búhos nevados sobre ramas floreadas', description: 'Figura decorativa de animal', price: 20.99,
+        category: 'animales', imageUrl: '/catalog/animales/Búhos nevados sobre rama floral.webp', variants: [] },
+
+      { id: 2, name: 'Rana jardinera sobre roca', description: 'Figura decorativa de jardín', price: 20.99,
+        category: 'jardin', imageUrl: '/catalog/animales/jardin, Rana jardinera sobre roca.webp', variants: [] },
+
+      { id: 2, name: 'Capibara con mochila', description: 'Figura decorativa de otros', price: 20.99,
+        category: 'otros', imageUrl: '/catalog/animales/otros, capibara con mochila verde.webp', variants: [] },
+
+      { id: 2, name: 'Sidd', description: 'Figura decorativa de otros', price: 20.99,
+        category: 'otros', imageUrl: '/catalog/animales/otros, Sidd.webp', variants: [] },
+
+      
 
       { id: 3, name: 'Lámpara de sal: Elefante hindú', description: 'Lámpara de sal con figura de elefante hindú', price: 20.99,
         category: 'lamparas', imageUrl: '/catalog/lamparas/religiosas, elefante hindú.jpg', variants: [
